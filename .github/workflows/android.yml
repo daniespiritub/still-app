@@ -1,0 +1,66 @@
+name: Still Android
+
+on:
+  push:
+    branches: [main]
+    tags: ["v*"]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: write   # only to attach the APK to a GitHub Release on v* tags
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      # Release signing, only when the secrets exist (see README). Never in the repo.
+      STILL_KEYSTORE_B64: ${{ secrets.STILL_KEYSTORE_B64 }}
+      STILL_KEYSTORE_PASSWORD: ${{ secrets.STILL_KEYSTORE_PASSWORD }}
+      STILL_KEY_ALIAS: ${{ secrets.STILL_KEY_ALIAS }}
+      STILL_KEY_PASSWORD: ${{ secrets.STILL_KEY_PASSWORD }}
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-java@v5
+        with:
+          distribution: temurin
+          java-version: "17"
+      - uses: gradle/actions/setup-gradle@v5
+
+      - name: Restore the signing key (if configured)
+        if: env.STILL_KEYSTORE_B64 != ''
+        run: |
+          echo "$STILL_KEYSTORE_B64" | base64 --decode > "$RUNNER_TEMP/still.jks"
+          echo "STILL_KEYSTORE_FILE=$RUNNER_TEMP/still.jks" >> "$GITHUB_ENV"
+
+      - name: Unit tests
+        run: ./gradlew --no-daemon testDebugUnitTest
+
+      - name: Build APKs
+        run: ./gradlew --no-daemon assembleDebug assembleRelease
+
+      - name: Collect APKs
+        run: |
+          mkdir -p dist
+          cp app/build/outputs/apk/debug/app-debug.apk dist/Still-debug.apk
+          REL=$(ls app/build/outputs/apk/release/*.apk | head -1)
+          case "$REL" in *unsigned*) cp "$REL" dist/Still-release-unsigned.apk ;; *) cp "$REL" dist/Still.apk ;; esac
+          rm -f "$RUNNER_TEMP/still.jks"
+          ls -la dist
+
+      - uses: actions/upload-artifact@v5
+        with:
+          name: Still-apk
+          path: dist/*.apk
+
+      # Only the signed Still.apk ever goes to a release (never the debug or an unsigned build).
+      - name: Attach to the GitHub Release (v* tags, signed builds only)
+        if: startsWith(github.ref, 'refs/tags/v') && env.STILL_KEYSTORE_B64 != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh release create "${GITHUB_REF_NAME}" dist/Still.apk --generate-notes || gh release upload "${GITHUB_REF_NAME}" dist/Still.apk --clobber

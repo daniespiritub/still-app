@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Still's mark: an open green ring (the music going on) around a red line (the cut). -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <path android:strokeColor="#22D36B" android:strokeWidth="6.5" android:strokeLineCap="round"
+        android:fillColor="#00000000"
+        android:pathData="M64.5,35.8 A21,21 0,1 1,43.5 35.8" />
+    <path android:strokeColor="#FF3D50" android:strokeWidth="6.5" android:strokeLineCap="round"
+        android:fillColor="#00000000"
+        android:pathData="M54,31 L54,52" />
+</vector>

@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name" translatable="false">Still</string>
+    <string name="turn_on">Turn Still on</string>
+    <string name="turn_off">Turn Still off</string>
+    <string name="status_off">Off</string>
+    <string name="status_listening">Listening</string>
+    <string name="status_waiting">Waiting for Spotify to play</string>
+    <string name="status_ad">Ad playing</string>
+    <string name="status_ad_muted">Ad muted</string>
+    <string name="status_skipping">Skipping the ad…</string>
+    <string name="status_no_spotify">Spotify is not installed</string>
+    <string name="status_needs_access">Still needs media access</string>
+    <plurals name="skipped_today">
+        <item quantity="one">ad skipped today</item>
+        <item quantity="other">ads skipped today</item>
+    </plurals>
+    <plurals name="muted_today">
+        <item quantity="one">ad muted today</item>
+        <item quantity="other">ads muted today</item>
+    </plurals>
+    <string name="setup_title">To finish setting up</string>
+    <string name="setup_spotify">Install Spotify</string>
+    <string name="setup_access">Allow Still to see what Spotify is playing (notification access)</string>
+    <string name="setup_battery">Let Still run without battery restrictions</string>
+    <string name="setup_shell">Skipping needs one extra permission to restart Spotify. Use Shizuku or root.</string>
+    <string name="use_shizuku">Use Shizuku</string>
+    <string name="use_root">Use root</string>
+    <string name="action_allow">Allow</string>
+    <string name="action_install">Install</string>
+    <string name="test_skip">Test a restart now</string>
+    <string name="log_title">Activity log</string>
+    <string name="log_empty">Nothing yet.</string>
+    <string name="log_clear">Clear log</string>
+    <string name="guide_title">Set up Still</string>
+    <string name="guide_skip_title">Turn on ad skipping</string>
+    <string name="guide_dev_options">First unlock Developer options: in the page that opens go to Software information (on some phones it is right there) and tap “Build number” 7 times. Then come back here.</string>
+    <string name="guide_wireless">Still opens Developer options on “Wireless debugging”:\n1. Turn it on. If asked, tick “Always allow on this network”.\n2. Open “Wireless debugging” and tap the option to pair a device with a code.\n3. Open Still’s notification at the top, tap “Type code” and enter the 6 digits.\nYou only do this once.</string>
+    <string name="guide_need_wifi">Connect to Wi-Fi first: wireless debugging needs it.</string>
+    <string name="guide_paired_off">Still is paired, but wireless debugging is off right now (it needs Wi-Fi).</string>
+    <string name="guide_other_ways">Already using Shizuku or root?</string>
+    <string name="action_reconnect">Reconnect</string>
+    <string name="action_pair_again">Pair again</string>
+    <string name="action_open_settings">Open Settings</string>
+    <string name="action_start">Start</string>
+    <string name="action_open_again">Open again</string>
+    <string name="pair_waiting">Waiting for the code…</string>
+    <string name="pair_found">Now type the code in Still’s notification</string>
+    <string name="pair_pairing">Pairing…</string>
+    <string name="pair_failed">Pairing failed: open the pairing window again and type the new code</string>
+    <string name="pair_channel">Setup</string>
+    <string name="pair_n_waiting_title">Still is waiting for the pairing code</string>
+    <string name="pair_n_waiting_text">In Wireless debugging tap the option to pair a device with a code</string>
+    <string name="pair_n_found_title">Type the 6-digit code here</string>
+    <string name="pair_n_found_text">The 6-digit code shown on screen. Open this notification and tap “Type code”.</string>
+    <string name="pair_n_pairing">Pairing with wireless debugging…</string>
+    <string name="pair_n_done_title">Done! Still now skips ads</string>
+    <string name="pair_n_done_text">You never need to do this again, not even after a restart.</string>
+    <string name="pair_n_failed_title">Pairing failed</string>
+    <string name="pair_n_failed_text">Open the pairing window again and type the new code.</string>
+    <string name="pair_n_hint">6-digit code</string>
+    <string name="pair_n_action">Type code</string>
+    <string name="pair_error_code">The code must have 6 digits</string>
+    <string name="pair_error_not_found">Still can’t see the pairing window: is it still open?</string>
+    <string name="pair_error_connect">Paired, but the connection failed: check that Wi-Fi is on</string>
+    <string name="chip_on">On</string>
+    <string name="chip_off">Off</string>
+    <string name="switch_on_sub">Skips ads on its own, even with the app closed</string>
+    <string name="switch_off_sub">Ads play as usual</string>
+    <string name="guide_progress">%1$d of %2$d</string>
+    <string name="hint_tap_on">Tap the discs to switch Still on</string>
+    <string name="hint_tap_off">Tap the discs to switch Still off</string>
+    <string name="tally_today">Today</string>
+    <plurals name="tally_skipped">
+        <item quantity="one">%d skipped</item>
+        <item quantity="other">%d skipped</item>
+    </plurals>
+    <plurals name="tally_muted">
+        <item quantity="one">%d muted</item>
+        <item quantity="other">%d muted</item>
+    </plurals>
+    <string name="step_access">Notification access</string>
+    <string name="step_skip">Ad skipping</string>
+    <string name="step_battery">No battery limits</string>
+    <string name="guide_dev_short">Open Software information and tap “Build number” 7 times.</string>
+    <string name="guide_wireless_short">1. Turn on “Wireless debugging”\n2. Tap “Pair device with pairing code”\n3. Type the code in Still’s notification</string>
+    <string name="guide_need_wifi_short">Wi-Fi needed</string>
+    <string name="guide_paired_off_short">Wireless debugging is off</string>
+    <string name="chip_ad">Ad</string>
+    <string name="chip_muted">Muted</string>
+    <string name="chip_skipping">Skipping…</string>
+    <string name="waiting_short">Waiting for Spotify</string>
+    <string name="tools_test">Test a restart</string>
+    <plurals name="steps_left">
+        <item quantity="one">%d step left</item>
+        <item quantity="other">%d steps left</item>
+    </plurals>
+    <plurals name="skipped_short">
+        <item quantity="one">ad skipped today</item>
+        <item quantity="other">ads skipped today</item>
+    </plurals>
+    <plurals name="muted_short">
+        <item quantity="one">muted</item>
+        <item quantity="other">muted</item>
+    </plurals>
+    <string name="open_spotify">Open Spotify</string>
+    <!-- About sheet and updates -->
+    <string name="info">About</string>
+    <string name="version">Version %1$s</string>
+    <string name="close">Close</string>
+    <string name="update_check">Check for updates</string>
+    <string name="update_check_short">Check</string>
+    <string name="update_checking">Checking…</string>
+    <string name="update_latest">You have the latest version</string>
+    <string name="update_available">New version %1$s</string>
+    <string name="update_now">Update</string>
+    <string name="update_downloading">Downloading %1$d%%</string>
+    <string name="update_installing">Installing…</string>
+    <string name="update_failed">Update failed</string>
+    <string name="retry">Try again</string>
+    <string name="support">Buy me a coffee</string>
+    <string name="helper_channel">Skip helper</string>
+    <string name="helper_title">Skip helper is running</string>
+    <string name="helper_text">It has wireless-debugging rights and uses them only to restart or mute Spotify. It stops when the phone restarts.</string>
+    <string name="helper_stop">Stop</string>
+    <string name="auto_title">Turn back on after a restart</string>
+    <string name="auto_text">Still switches Wireless debugging back on by itself (Wi-Fi needed). Some banking apps refuse to work while it is on.</string>
+    <string name="guide_helper_note">Still will then keep a small helper running with debugging rights. You will see it here and in a notification, and you can stop it at any time.</string>
+    <string name="restricted_hint">Android blocks this permission for apps downloaded from the browser. Tap Allow once; if Android says it is a restricted setting, open App info › ⋮ › Allow restricted settings, then come back.</string>
+    <string name="action_app_info">Open App info</string>
+</resources>
