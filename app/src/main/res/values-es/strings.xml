@@ -118,6 +118,7 @@
     <string name="update_failed">No se pudo actualizar</string>
     <string name="retry">Reintentar</string>
     <string name="support">Invítame un café</string>
+    <string name="star_github">Dale una ⭐ a Still en GitHub</string>
     <string name="helper_channel">Asistente para saltar</string>
     <string name="helper_title">Asistente para saltar activo</string>
     <string name="helper_text">Tiene permisos de depuración inalámbrica y solo los usa para reiniciar o silenciar Spotify. Se detiene al reiniciar el teléfono.</string>

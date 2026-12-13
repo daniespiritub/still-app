@@ -118,6 +118,7 @@
     <string name="update_failed">Aggiornamento non riuscito</string>
     <string name="retry">Riprova</string>
     <string name="support">Offrimi un caffè</string>
+    <string name="star_github">Lascia una ⭐ a Still su GitHub</string>
     <string name="helper_channel">Assistente per il salto</string>
     <string name="helper_title">Assistente per il salto attivo</string>
     <string name="helper_text">Ha i permessi del debug wireless e li usa solo per riavviare o silenziare Spotify. Si ferma al riavvio del telefono.</string>

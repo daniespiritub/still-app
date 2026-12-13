@@ -119,6 +119,7 @@
     <string name="update_failed">Update failed</string>
     <string name="retry">Try again</string>
     <string name="support">Buy me a coffee</string>
+    <string name="star_github">Give Still a ⭐ on GitHub</string>
     <string name="helper_channel">Skip helper</string>
     <string name="helper_title">Skip helper is running</string>
     <string name="helper_text">It has wireless-debugging rights and uses them only to restart or mute Spotify. It stops when the phone restarts.</string>
