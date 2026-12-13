@@ -3,6 +3,12 @@
 All notable changes to Still for Android. Versions follow `MAJOR.MINOR.PATCH`; the in-app
 updater only considers releases tagged `vX.Y.Z`.
 
+## [0.4.1] — 2026-12-13
+
+### Added
+- Info sheet: a "Give Still a ⭐ on GitHub" row under Instagram, opening the public
+  repository. A request, not a condition.
+
 ## [0.4.0] — 2026-12-13
 
 First public release. Source code published under the GPL-3.0-or-later with additional terms

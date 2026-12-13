@@ -24,8 +24,8 @@ android {
         applicationId = "io.github.stillapp.android"
         minSdk = 26
         targetSdk = 35
-        versionCode = 4
-        versionName = "0.4.0"
+        versionCode = 5
+        versionName = "0.4.1"
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
         // Updates come from the public releases repository (APKs only, no source).
         buildConfigField("String", "UPDATE_API", "\"https://api.github.com/repos/$UPDATE_REPO/releases/latest\"")
